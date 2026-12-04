@@ -1,15 +1,45 @@
+import "./App.css";
+import Greeting from "./components/Greeting/Greeting";
+import ClickMe from "./components/Button/ClickMe";
+import Disabled from "./components/Button/Disables";
+import Header from "./components/Header/Header";
+import Paragraph from "./components/Text/paragraph";
+import Grid from "./components/Grid/Grid";
+import Myinformation from "./components/Text/Information";
 
-import Test from "./components/test";
+function App() {
+  // js
+  const s = "raneem";
 
-function App(){
-return(
-   <>
-       <Test/>
-      
-   </>
- );
+  return (
+    <>
+      {/* html */}
+      <Header />
+      <Greeting name={s} />
+      {/* props */}
+      {/* self closed */}
+
+      <div className="flex flex-row gap-3 flex-nowrap justify-center">
+        <ClickMe />
+        <Disabled />
+      </div>
+
+      {/* <Paragraph i /> */}
+
+      <div className="my-[20px] p-3">
+        <Myinformation
+          name="sewar"
+          age={322}
+          major={"ssss"}
+          car={true}
+        />
+      </div>
+
+      <div>
+        <Grid />
+      </div>
+    </>
+  );
 }
 
-
 export default App;
-// component based archetecture => cba

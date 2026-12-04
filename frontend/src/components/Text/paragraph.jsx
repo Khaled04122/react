@@ -1,25 +1,19 @@
-export default function Paragraph(){
-return <>
+export default function Paragraph({
+  info = {
+    name: "No name",
+    age: 0,
+    uni: null,
+    info: "no info",
+  },
+}) {
+  console.log("info", info);
 
-<p className=" my-[3opx] w-[75%] p-3 text-xl"> Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?
-      orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     magnam ullam similique blanditiis totam laudantium sed soluta atque!
-      Beatae quis et, error ipsam nesciunt quod nulla?orem ipsum dolor sit amet consectetur, adipisicing elit. Nulla tempora eos illum, nam,
-     
-      </p>
-
-
-
-
-  </>
+  return (
+    <>
+      <p className=" text-xl">my name {info?.name}</p>
+      <p className=" text-xl">my university {info?.age}</p>
+      <p className=" text-xl">my age: {info?.uni}</p>
+      <p className=" text-xl">my info {info?.info}</p>
+    </>
+  );
 }

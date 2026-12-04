@@ -1,8 +1,18 @@
-export default function Greeting(){
+import Paragraph from "../Text/Paragraph";
 
-  return(
-  <>
-     <h1> Hi ,user.</h1>
-  </>
+export default function Greeting({ name }) {
+  const obj = {
+    name: "sewar",
+    uni: "yarmouk",
+    age: 22,
+    info: true,
+  };
+
+  return (
+    <>
+      <h1>Hi, {name} </h1>
+      <Paragraph info={obj} />
+      {/* jsx */}
+    </>
   );
 }
