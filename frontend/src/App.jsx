@@ -3,7 +3,7 @@ import Greeting from "./components/Greeting/Greeting";
 import ClickMe from "./components/Button/ClickMe";
 import Disabled from "./components/Button/Disables";
 import Header from "./components/Header/Header";
-import Paragraph from "./components/Text/paragraph";
+import Paragraph from "./components/Text/Paragraph";
 import Grid from "./components/Grid/Grid";
 import Myinformation from "./components/Text/Information";
 
@@ -24,7 +24,7 @@ function App() {
         <Disabled />
       </div>
 
-      {/* <Paragraph i /> */}
+      <Paragraph i="Hello, world!" />
 
       <div className="my-[20px] p-3">
         <Myinformation
