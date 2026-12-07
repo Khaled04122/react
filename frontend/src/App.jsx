@@ -6,6 +6,7 @@ import Header from "./components/Header/Header";
 import Paragraph from "./components/Text/Paragraph";
 import Grid from "./components/Grid/Grid";
 import Myinformation from "./components/Text/Information";
+import ReadData from "./components/Data/ReadData";
 
 function App() {
   // js
@@ -14,12 +15,13 @@ function App() {
   return (
     <>
       {/* html */}
-      <Header />
-      <Greeting name={s} />
+      {/* <Header /> */}
+      <Greeting  />
+      <ReadData />
       {/* props */}
       {/* self closed */}
 
-      <div className="flex flex-row gap-3 flex-nowrap justify-center">
+      {/* <div className="flex flex-row gap-3 flex-nowrap justify-center">
         <ClickMe />
         <Disabled />
       </div>
@@ -37,7 +39,7 @@ function App() {
 
       <div>
         <Grid />
-      </div>
+      </div> */}
     </>
   );
 }
